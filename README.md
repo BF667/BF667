@@ -1,7 +1,8 @@
 <h1 align="center">Hi 👋, I'm BF667</h1>
 
 
-<img align="right" alt="Misato Katsuragi" width="400" src="https://tenor.com/id/view/amon-evangelion-gif">
+<div class="tenor-gif-embed" data-postid="23361307" data-share-method="host" data-aspect-ratio="1.09966" data-width="100%"><a href="https://tenor.com/view/amon-evangelion-gif-23361307">Amon Evangelion GIF</a>from <a href="https://tenor.com/search/amon-gifs">Amon GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=BF667&label=Profile%20Views&color&style=for-the-badge" alt="Profile views"/></p>
 
