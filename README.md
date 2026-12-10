@@ -3,7 +3,7 @@
 
 <img align="right" alt="mama" width="400" src="assets/icons/amon-evangelion.gif">
 
-<p align="left"><img src="https://komarev.com/ghpvc/?username=BF667&label=Profile%20Views&color&style=for-the-badge" alt="Profile views"/></p>
+---
 
 - 🔭 Currently working on [AsukaRVC](https://github.com/AsukaDrv/AsukaRVC) and [Advanced RVC Inference](https://github.com/ArkanDash/Advanced-RVC-Inference)
 
