@@ -1,9 +1,14 @@
+
+
+
 <h1 align="center">Hi 👋, I'm BF667</h1>
 
 
 <img align="right" alt="mama" width="400" src="assets/icons/amon-evangelion.gif">
 
 </p>
+
+
 ---
 
 - 🔭 Currently working on [AsukaRVC](https://github.com/AsukaDrv/AsukaRVC) and [Advanced RVC Inference](https://github.com/ArkanDash/Advanced-RVC-Inference)
@@ -55,4 +60,6 @@
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" width="48" height="48"/></a>
 <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="48" height="48"/></a>
 </p>
+
+
 
