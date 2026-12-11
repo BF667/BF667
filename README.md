@@ -3,11 +3,11 @@
 
 <img align="right" alt="mama" width="400" src="assets/icons/amon-evangelion.gif">
 
+</p>
 ---
 
 - 🔭 Currently working on [AsukaRVC](https://github.com/AsukaDrv/AsukaRVC) and [Advanced RVC Inference](https://github.com/ArkanDash/Advanced-RVC-Inference)
 
-- 🏠 Part of the [AI HUB](https://discord.gg/aihub) community
 
 
 - 🌱 Always leveling up in **AI and software maker**
