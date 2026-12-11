@@ -61,11 +61,11 @@
 <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" title="GitHub" width="48" height="48"/></a>
 </p>
 
-<\p>
+</p> 
 
 
 
-Student At: <a href="https://smkndonorojo1.wordpress.com/" target="_blank" rel="noreferrer"><img src="assets/icons/232321.jpg" alt="Smk negri 1 donorojo" title="Smk negri 1 donorojo" width="48" height="48"/>
+Student At: <a href="https://smkndonorojo1.wordpress.com/" target="_blank" rel="noreferrer"><img src="assets/icons/232321.jpg" alt="Smk negri 1 donorojo" title="Smk negri 1 donorojo" width="38" height="38"/>
 
 [](https://gabalpha.github.io/read-audio/?p=https://github.com/BF667/BF667/raw/refs/heads/main/assets/songs/masih_adakah_waktu.mp3)
 
